@@ -62,3 +62,4 @@ Adopt one habit from day one: load a blank kit and map the step sequencer to a s
 Waldorf Attack is a product of Waldorf Music. All trademarks and product names belong to their respective owners. This interview is an independent account for editorial purposes and is not affiliated with or endorsed by the vendor.
 
 <!-- m:2cd1d5a0d2 -->
+
